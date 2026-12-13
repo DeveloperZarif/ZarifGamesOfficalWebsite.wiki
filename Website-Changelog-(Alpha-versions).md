@@ -6,3 +6,5 @@ used a placeholder text for now
 Added some text for Clarification
 ## Alpha 0.0.3
 Added website creation time
+## Alpha 0.0.4
+Renamed the test page to Blog and added update time at homepage and added The first ever blog in my website
