@@ -8,3 +8,7 @@ Added some text for Clarification
 Added website creation time
 ## Alpha 0.0.4
 Renamed the test page to Blog and added update time at homepage and added The first ever blog in my website
+## Alpha 0.0.5
+Adds:
+* more text's at homepage
+* updated Error404 webpage
